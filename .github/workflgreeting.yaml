@@ -1,0 +1,11 @@
+name: greeting
+on:
+  push:
+    branches:
+      - main
+jobs:
+  greeting_job:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Greeting
+        run: echo "Hello, Sooraj!"
